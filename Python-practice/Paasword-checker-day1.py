@@ -14,7 +14,7 @@ def check_password_strength(password):
     else:
         return "Weak Password"
 
-# Test cases
+# Tet cases
 passwords = ["abc123", "Python2026", "P@ssw0rd!26"]
 for pwd in passwords:
     print(f"{pwd}: {check_password_strength(pwd)}")
