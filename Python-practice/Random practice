@@ -15,7 +15,7 @@ for i in range(2, 15, 3):
     print(i)
 
 # Try-Except with If-Else logic
-print("\nAge Eligibility Checker:")
+print("\nAge Eligibility Check:")
 try:
     pip = int(input("Enter your age: "))
     
