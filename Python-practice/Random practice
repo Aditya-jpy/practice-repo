@@ -1,0 +1,31 @@
+# Practice: Functions, Lambda, Loops, Try-Except, and If-Else
+
+def greet():
+    print("Kaise ho gaon walo!")
+
+greet()
+
+# Lambda function example
+multiply = lambda a, b: a * b
+print("Multiply result:", multiply(3, 4))
+
+# For loop example
+print("\nLoop output:")
+for i in range(2, 15, 3):
+    print(i)
+
+# Try-Except with If-Else logic
+print("\nAge Eligibility Checker:")
+try:
+    pip = int(input("Enter your age: "))
+    
+    if pip <= 27:
+        print(f"You are not eligible because you are {pip} years old.")
+    else:
+        print(f"You are eligible because you are {pip} years old.")
+
+except ValueError:
+    print("Error: Please sirf number hi enter karein!")
+
+finally:
+    print("Program run ho jayega!")
